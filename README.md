@@ -1,6 +1,6 @@
 I'm a Computer Science student at NTU.
 
-Incoming SWE intern at TikTok (global distributed payments). Previously AI engineer intern at Akro, SWE intern at InterSystems, and research intern at MIT Julia Lab.
+SWE intern at TikTok (global distributed payments). Previously AI engineer intern at Akro, SWE intern at InterSystems, and research intern at MIT Julia Lab.
 
 | Platform | Contact |
 |---|---|
